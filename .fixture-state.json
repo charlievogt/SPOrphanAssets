@@ -1,0 +1,20 @@
+{
+  "RunId": "143a16d7",
+  "SiteUrl": "https://lgwxt.sharepoint.com/sites/sporphan-test",
+  "NormalPage": "OrphanFixture-Normal-143a16d7",
+  "RenamedPageOrig": "OrphanFixture-OriginalName-143a16d7",
+  "RenamedPageNew": "OrphanFixture-NewName-143a16d7",
+  "DeletedPage": "OrphanFixture-Deleted-143a16d7",
+  "StrayFolder": "OrphanFixture-Strays-143a16d7",
+  "CrossRefPage": "OrphanFixture-CrossRef-143a16d7",
+  "ExpectedOrphans": [
+    "/sites/sporphan-test/SiteAssets/SitePages/OrphanFixture-Deleted-143a16d7/deleted.png",
+    "/sites/sporphan-test/SiteAssets/SitePages/OrphanFixture-Strays-143a16d7/manual-upload.pdf"
+  ],
+  "ExpectedRetained": [
+    "/sites/sporphan-test/SiteAssets/SitePages/OrphanFixture-Normal-143a16d7/normal.png",
+    "/sites/sporphan-test/SiteAssets/SitePages/OrphanFixture-OriginalName-143a16d7/renamed.png",
+    "/sites/sporphan-test/SiteAssets/SitePages/OrphanFixture-Normal-143a16d7/crossref-source.png"
+  ],
+  "Created": "2026-05-05T21:09:12.5988401Z"
+}

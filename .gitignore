@@ -1,0 +1,23 @@
+# Local secrets / connection state
+*.PnPPSConfig
+.pnpcredentials
+secrets.ps1
+*.local.ps1
+fixture-state-*.json
+
+# Build/test output
+TestResults.xml
+coverage.xml
+*.nupkg
+
+# IDE
+.vs/
+.vscode/launch.json
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PowerShell module install cache
+*.pssession
